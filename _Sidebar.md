@@ -14,7 +14,7 @@
 </details>
 
 <details>
-  <summary>⛲ 세미나 </summary>
+  <summary>⛲ 트러블 슈팅 </summary>
   <div markdown="1">
     <ul>
     </ul>
