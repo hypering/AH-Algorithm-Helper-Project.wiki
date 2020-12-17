@@ -2,6 +2,8 @@
 
 ### 🌃 AH-Algorithm-Helper
 
+🍇 [기획서](https://docs.google.com/presentation/d/19p5iXcQ2ks0uo56nhjxoOQovWRTGAasW6RV0o_1xUuU/edit#slide=id.ga925ae4d1d_0_0)
+
 <details>
   <summary>⛺ 스크럼 </summary>
   <div markdown="1">
