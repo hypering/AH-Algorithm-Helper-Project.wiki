@@ -10,6 +10,7 @@
     <ul>
       <li> <a href="https://github.com/hypering/AH-Algorithm-Helper-Project/wiki/Day1-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 1차 회의</a> </li>
       <li> <a href="https://github.com/hypering/AH-Algorithm-Helper-Project/wiki/Day2-%EC%8A%A4%ED%81%AC%EB%9F%BC"> 2차 회의</a> </li>
+      <li> <a href="https://github.com/hypering/AH-Algorithm-Helper-Project/wiki/3%EC%B0%A8-%ED%9A%8C%EC%9D%98"> 3차 회의</a> </li>
    </ul>
   </div>
 </details>
