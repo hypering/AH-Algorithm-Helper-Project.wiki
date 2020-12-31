@@ -30,6 +30,7 @@
     <ul>
       <li> <a href="https://github.com/hypering/AH-Algorithm-Helper-Project/wiki/%EA%B0%84%EB%8B%A8%ED%95%9C-React-Hooks-%EA%B0%9C%EB%85%90-%EC%A0%95%EB%A6%AC"> React Hooks 개념</a> </li>
       <li> <a href="https://github.com/hypering/AH-Algorithm-Helper-Project/wiki/%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EB%B0%8F-Hooks-%ED%95%99%EC%8A%B5"> 리액트 상태관리 및 Hooks 학습</a> </li>
+      <li> <a href="https://github.com/hypering/AH-Algorithm-Helper-Project/wiki/%EC%9B%B9%ED%8C%A9-%ED%95%99%EC%8A%B5-%EB%B0%8F-%EC%8B%A4%EC%8A%B5"> 웹팩 학습 및 실습</a> </li>
     </ul>
   </div>
 </details>
