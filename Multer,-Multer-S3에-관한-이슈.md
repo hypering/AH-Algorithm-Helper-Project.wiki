@@ -10,7 +10,7 @@ db에 글의 내용을 업로드 해주는 write는 먼저 HTML의 Form, Form Su
 그 뒤에 추가로 작성한 imageupload는 fetch를 이용해 작성했다.
 
 ## 추가적인 데이터 전송 불가
-write로 데이터를 보낼때 기존 파일명에 시간함수를 붙인 새로운 파일명(이하 nickname)을 전송해야하지만 폼을 이용한 전송은 해당 페이지에 존재하는 요소들 외에 추가적으로 따로 설정해둔 변수를 전송할 수 없다는 점 때문에 <input type="text" hidden/> 을 이용해 보이지 않는 input box를 이용해 해당 요소에 nickname을 저장해 전송하기로 했다.
+write로 데이터를 보낼때 기존 파일명에 시간함수를 붙인 새로운 파일명(이하 nickname)을 전송해야하지만 폼을 이용한 전송은 해당 페이지에 존재하는 요소들 외에 추가적으로 따로 설정해둔 변수를 전송할 수 없다는 점 때문에 "<input type="text" hidden/>" 을 이용해 보이지 않는 input box를 이용해 해당 요소에 nickname을 저장해 전송하기로 했다.
 
 ## fetch를 이용해 FormData 전송
 
